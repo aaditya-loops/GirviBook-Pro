@@ -101,8 +101,8 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/tannuvijay/Bank-Owner.git
-cd Bank-Owner
+git clone https://github.com/aaditya-loops/GirviBook-Pro.git
+cd GirviBook-Pro
 
 # Install dependencies
 npm install
@@ -173,4 +173,7 @@ MONGO_URI=mongodb://127.0.0.1:27017/bankApp
 ## 👤 Author
 
 **Aaditya Vijay**  
-Built to solve a real-world problem for small jewellery pawn shop businesses in India — replacing paper ledgers with a secure, digital system.
+B.Tech Student @ IIIT Kota  
+GitHub: [@aaditya-loops](https://github.com/aaditya-loops)
+
+Built to solve a real-world problem for small jewellery pawn shop businesses in India — replacing paper ledgers with a secure, digital multi-tenant system.
